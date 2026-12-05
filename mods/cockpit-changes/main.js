@@ -21,7 +21,7 @@ const key = () => JSON.stringify(location());
 const READ = ["--no-optional-locks", "-c", "core.fsmonitor=false", "-c", "diff.autoRefreshIndex=false"];
 const ago = (time) => {
   const s = Math.max(0, Date.now() / 1000 - time);
-  return s < 3600 ? `hace ${Math.max(1, Math.round(s / 60))} min` : s < 86400 ? `hace ${Math.round(s / 3600)} h` : `hace ${Math.round(s / 86400)} d`;
+  return s < 3600 ? `${Math.max(1, Math.round(s / 60))} min ago` : s < 86400 ? `${Math.round(s / 3600)} h ago` : `${Math.round(s / 86400)} d ago`;
 };
 // Graph list keys: a commit's sha, or its details/file rows under it.
 const itemKey = (it) => (it.meta ? `${it.row.commit.sha}\0meta` : it.file ? `${it.row.commit.sha}\0file\0${it.file.path}` : it.row.commit.sha);
