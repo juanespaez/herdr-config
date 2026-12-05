@@ -98,7 +98,7 @@ throwaway repos). They aren't installed.
 
 ## License
 
-[MIT](LICENSE), covering my own files: the `cockpit-*` mods (including `cockpit-changes`), `keyhelper`, the `cockpit` and
-`my-main` layouts, the `cockpit` theme, `keys.json` and `settings.json`. The shipped Herdr
+[MIT](LICENSE), covering my own files: the `cockpit-*` mods (including `cockpit-changes`), `keyhelper`,
+the `cockpit` and `my-main` layouts, the `cockpit` theme, `keys.json` and `settings.json`. The shipped Herdr
 files included for completeness (other mods, layouts, `frame/`, `icons/`) belong to their
 respective authors and keep their own terms; see `icons/LICENSE-*.txt` and `icons/LICENSES.md`.
